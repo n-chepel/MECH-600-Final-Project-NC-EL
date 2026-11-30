@@ -1,0 +1,193 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : reconstructParMesh -constant
+Date   : Nov 30 2026
+Time   : 02:51:37
+Host   : cpupool6.int.mech501.calculquebec.cloud
+PID    : 11158
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Merge individual processor meshes back into one master mesh.
+Use if the original master mesh has been deleted or the processor meshes
+have been modified (topology change).
+This tool will write the resulting mesh to a new time step and construct
+xxxxProcAddressing files in the processor meshes so reconstructPar can be
+used to regenerate the fields on the master mesh.
+
+Not well tested & use at your own risk!
+
+Merge assuming correct, fully matched procBoundaries.
+
+Found 16 processor directories
+    Reading database "SST_resol/processor0"
+    Reading database "SST_resol/processor1"
+    Reading database "SST_resol/processor2"
+    Reading database "SST_resol/processor3"
+    Reading database "SST_resol/processor4"
+    Reading database "SST_resol/processor5"
+    Reading database "SST_resol/processor6"
+    Reading database "SST_resol/processor7"
+    Reading database "SST_resol/processor8"
+    Reading database "SST_resol/processor9"
+    Reading database "SST_resol/processor10"
+    Reading database "SST_resol/processor11"
+    Reading database "SST_resol/processor12"
+    Reading database "SST_resol/processor13"
+    Reading database "SST_resol/processor14"
+    Reading database "SST_resol/processor15"
+
+Time = constant
+
+
+Writing merged mesh to "constant/polyMesh"
+
+Reconstructing addressing from processor meshes to the newly reconstructed mesh
+
+Processor 0
+Read processor mesh: "SST_resol/processor0"
+Writing addressing : "SST_resol/processor0/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 1
+Read processor mesh: "SST_resol/processor1"
+Writing addressing : "SST_resol/processor1/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 2
+Read processor mesh: "SST_resol/processor2"
+Writing addressing : "SST_resol/processor2/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 3
+Read processor mesh: "SST_resol/processor3"
+Writing addressing : "SST_resol/processor3/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 4
+Read processor mesh: "SST_resol/processor4"
+Writing addressing : "SST_resol/processor4/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 5
+Read processor mesh: "SST_resol/processor5"
+Writing addressing : "SST_resol/processor5/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 6
+Read processor mesh: "SST_resol/processor6"
+Writing addressing : "SST_resol/processor6/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 7
+Read processor mesh: "SST_resol/processor7"
+Writing addressing : "SST_resol/processor7/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 8
+Read processor mesh: "SST_resol/processor8"
+Writing addressing : "SST_resol/processor8/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 9
+Read processor mesh: "SST_resol/processor9"
+Writing addressing : "SST_resol/processor9/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 10
+Read processor mesh: "SST_resol/processor10"
+Writing addressing : "SST_resol/processor10/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 11
+Read processor mesh: "SST_resol/processor11"
+Writing addressing : "SST_resol/processor11/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 12
+Read processor mesh: "SST_resol/processor12"
+Writing addressing : "SST_resol/processor12/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 13
+Read processor mesh: "SST_resol/processor13"
+Writing addressing : "SST_resol/processor13/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 14
+Read processor mesh: "SST_resol/processor14"
+Writing addressing : "SST_resol/processor14/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Processor 15
+Read processor mesh: "SST_resol/processor15"
+Writing addressing : "SST_resol/processor15/constant/polyMesh"
+    pointProcAddressing
+    faceProcAddressing
+    cellProcAddressing
+    boundaryProcAddressing
+
+Time = 3200
+No meshes
+
+End
+

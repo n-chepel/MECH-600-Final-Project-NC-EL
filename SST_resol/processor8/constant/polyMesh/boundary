@@ -1,0 +1,125 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      binary;
+    arch        "LSB;label=32;scalar=64";
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+12
+(
+    inlet
+    {
+        type            patch;
+        nFaces          0;
+        startFace       2247332;
+    }
+    outlet
+    {
+        type            patch;
+        nFaces          0;
+        startFace       2247332;
+    }
+    ground
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          0;
+        startFace       2247332;
+    }
+    top
+    {
+        type            symmetry;
+        inGroups        1(symmetry);
+        nFaces          0;
+        startFace       2247332;
+    }
+    side_left
+    {
+        type            symmetry;
+        inGroups        1(symmetry);
+        nFaces          4025;
+        startFace       2247332;
+    }
+    side_right
+    {
+        type            symmetry;
+        inGroups        1(symmetry);
+        nFaces          0;
+        startFace       2251357;
+    }
+    ahmed_body
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          33945;
+        startFace       2251357;
+    }
+    procBoundary8to6
+    {
+        type            processor;
+        inGroups        1(processor);
+        nFaces          6;
+        startFace       2285302;
+        matchTolerance  0.0001;
+        transform       unknown;
+        myProcNo        8;
+        neighbProcNo    6;
+    }
+    procBoundary8to9
+    {
+        type            processor;
+        inGroups        1(processor);
+        nFaces          7940;
+        startFace       2285308;
+        matchTolerance  0.0001;
+        transform       unknown;
+        myProcNo        8;
+        neighbProcNo    9;
+    }
+    procBoundary8to10
+    {
+        type            processor;
+        inGroups        1(processor);
+        nFaces          1485;
+        startFace       2293248;
+        matchTolerance  0.0001;
+        transform       unknown;
+        myProcNo        8;
+        neighbProcNo    10;
+    }
+    procBoundary8to13
+    {
+        type            processor;
+        inGroups        1(processor);
+        nFaces          27;
+        startFace       2294733;
+        matchTolerance  0.0001;
+        transform       unknown;
+        myProcNo        8;
+        neighbProcNo    13;
+    }
+    procBoundary8to14
+    {
+        type            processor;
+        inGroups        1(processor);
+        nFaces          8665;
+        startFace       2294760;
+        matchTolerance  0.0001;
+        transform       unknown;
+        myProcNo        8;
+        neighbProcNo    14;
+    }
+)
+
+// ************************************************************************* //

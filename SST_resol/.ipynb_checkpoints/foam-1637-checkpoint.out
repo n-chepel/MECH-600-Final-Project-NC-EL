@@ -1,0 +1,230 @@
+Lmod Warning:
+-------------------------------------------------------------------------------
+The following dependent module(s) are not currently loaded: ipykernel/2026a
+(required by: ipython-kernel/3.11)
+-------------------------------------------------------------------------------
+
+
+
+
+The following have been reloaded with a version change:
+  1) hdf5-mpi/1.14.6 => hdf5-mpi/1.14.2
+  2) ipykernel/2025a => ipykernel/2023b
+  3) paraview/6.0.0 => paraview/5.11.2
+  4) qt/6.5.3 => qt/5.15.11
+  5) scipy-stack/2025a => scipy-stack/2023b
+
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/MPI/gcc12/openmpi4/openfoam/v2412/OpenFOAM-v2412/platforms/linux64GccDPInt32Opt/bin/simpleFoam -parallel
+Date   : Nov 27 2026
+Time   : 15:38:08
+Host   : cpupool6.int.mech501.calculquebec.cloud
+PID    : 5486
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol
+nProcs : 16
+Hosts  :
+(
+    (cpupool6.int.mech501.calculquebec.cloud 8)
+    (cpupool7.int.mech501.calculquebec.cloud 8)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: convergence criteria
+    field p	 tolerance 1e-05
+    field U	 tolerance 1e-05
+    field "(k|omega)"	 tolerance 1e-05
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type RAS
+Selecting RAS turbulence model kOmegaSST
+Selecting patchDistMethod meshWave
+bounding k, min: 0 max: 0.24 average: 0.24
+RAS
+{
+    RASModel        kOmegaSST;
+    turbulence      on;
+    printCoeffs     on;
+    alphaK1         0.85;
+    alphaK2         1;
+    alphaOmega1     0.5;
+    alphaOmega2     0.856;
+    gamma1          0.55555556;
+    gamma2          0.44;
+    beta1           0.075;
+    beta2           0.0828;
+    betaStar        0.09;
+    a1              0.31;
+    b1              1;
+    c1              10;
+    F3              false;
+    decayControl    false;
+    kInf            0;
+    omegaInf        0;
+}
+
+No MRF models present
+
+No finite volume options present
+
+Starting time loop
+
+forceCoeffs forceCoeffs:
+    rho: rhoInf
+    Freestream density (rhoInf) set to 1.225
+    Not including porosity effects
+    magUInf: 40
+    lRef   : 1.044
+    Aref   : 0.056016
+    rhoInf : 1.225
+    Selecting all coefficients
+    - Drag force: Cd
+    - Drag force front: Cd(f)
+    - Drag force rear: Cd(r)
+    - Lift force: Cl
+    - Lift force front: Cl(f)
+    - Lift force rear: Cl(r)
+    - Pitch moment: CmPitch
+    - Roll moment: CmRoll
+    - Yaw moment: CmYaw
+    - Side force: Cs
+    - Side force front: Cs(f)
+    - Side force rear: Cs(r)
+
+
+Time = 1
+
+smoothSolver:  Solving for Ux, Initial residual = 1, Final residual = 0.0059266132, No Iterations 5
+smoothSolver:  Solving for Uy, Initial residual = 1, Final residual = 0.003646561, No Iterations 5
+smoothSolver:  Solving for Uz, Initial residual = 1, Final residual = 0.0057413501, No Iterations 5
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.0070978578, No Iterations 13
+GAMG:  Solving for p, Initial residual = 0.0029762424, Final residual = 2.66827e-05, No Iterations 3
+time step continuity errors : sum local = 0.00023319699, global = -2.9438232e-07, cumulative = -2.9438232e-07
+smoothSolver:  Solving for omega, Initial residual = 0.021141733, Final residual = 0.0001775674, No Iterations 3
+smoothSolver:  Solving for k, Initial residual = 1, Final residual = 0.0049369689, No Iterations 3
+bounding k, min: 0 max: 1.0922125 average: 0.26454788
+ExecutionTime = 11.6 s  ClockTime = 17 s
+
+forceCoeffs forceCoeffs write:
+    Coefficient	Total	Pressure	Viscous	Internal
+    Cd:	49.217795	47.404304	1.8134907	0
+    Cd(f):	25.396195	24.489136	0.90705976	0
+    Cd(r):	23.8216	22.915169	0.90643099	0
+    Cl:	9.0123071	9.0087573	0.0035497823	0
+    Cl(f):	1.1499426	1.1598193	-0.0098766706	0
+    Cl(r):	7.8623644	7.848938	0.013426453	0
+    CmPitch:	-3.3562109	-3.3445593	-0.011651562	0
+    CmRoll:	0.78729783	0.78698345	0.0003143833	0
+    CmYaw:	-2.4246327	-2.2084345	-0.21619822	0
+    Cs:	-2.7489158	-2.7478047	-0.0011111656	0
+    Cs(f):	-3.7990906	-3.5823368	-0.2167538	0
+    Cs(r):	1.0501748	0.83453212	0.21564264	0
+
+Time = 2
+
+Setting residual field for first solver iteration for solver field: Ux
+smoothSolver:  Solving for Ux, Initial residual = 0.021038286, Final residual = 0.00013951037, No Iterations 4
+Setting residual field for first solver iteration for solver field: Uy
+smoothSolver:  Solving for Uy, Initial residual = 0.081338379, Final residual = 0.00064923692, No Iterations 4
+Setting residual field for first solver iteration for solver field: Uz
+smoothSolver:  Solving for Uz, Initial residual = 0.048417991, Final residual = 0.00035658832, No Iterations 4
+Setting residual field for first solver iteration for solver field: p
+GAMG:  Solving for p, Initial residual = 0.23552473, Final residual = 0.0019923165, No Iterations 6
+GAMG:  Solving for p, Initial residual = 0.006244878, Final residual = 5.8451429e-05, No Iterations 18
+time step continuity errors : sum local = 0.00019590272, global = -9.2728719e-08, cumulative = -3.8711103e-07
+Setting residual field for first solver iteration for solver field: omega
+smoothSolver:  Solving for omega, Initial residual = 0.0055578884, Final residual = 4.2989962e-05, No Iterations 1
+Setting residual field for first solver iteration for solver field: k
+smoothSolver:  Solving for k, Initial residual = 0.18293444, Final residual = 0.00047145786, No Iterations 3
+bounding k, min: 0 max: 4.3843754 average: 0.416665
+ExecutionTime = 20.48 s  ClockTime = 26 s
+
+forceCoeffs forceCoeffs write:
+    Coefficient	Total	Pressure	Viscous	Internal
+    Cd:	37.563694	39.434145	-1.8704512	0
+    Cd(f):	19.461176	20.438997	-0.97782041	0
+    Cd(r):	18.102518	18.995148	-0.89263082	0
+    Cl:	7.794764	8.2784372	-0.4836732	0
+    Cl(f):	1.5411692	1.5600144	-0.018845168	0
+    Cl(r):	6.2535948	6.7184228	-0.46482803	0
+    CmPitch:	-2.3562128	-2.5792042	0.22299143	0
+    CmRoll:	0.67932943	0.72192423	-0.042594793	0
+    CmYaw:	-1.3980218	-1.453286	0.055264291	0
+    Cs:	-2.4485106	-2.5733623	0.12485163	0
+    Cs(f):	-2.6222771	-2.7399672	0.11769011	0
+    Cs(r):	0.17376644	0.16660491	0.007161526	0
+
+Time = 3
+
+Setting residual field for first solver iteration for solver field: Ux
+smoothSolver:  Solving for Ux, Initial residual = 0.00042598195, Final residual = 2.391436e-06, No Iterations 4
+Setting residual field for first solver iteration for solver field: Uy
+smoothSolver:  Solving for Uy, Initial residual = 0.0045999949, Final residual = 3.5621632e-05, No Iterations 4
+Setting residual field for first solver iteration for solver field: Uz
+smoothSolver:  Solving for Uz, Initial residual = 0.0014758339, Final residual = 1.0123251e-05, No Iterations 4
+Setting residual field for first solver iteration for solver field: p
+GAMG:  Solving for p, Initial residual = 0.29071793, Final residual = 0.0026021411, No Iterations 8
+GAMG:  Solving for p, Initial residual = 0.0048280657, Final residual = 4.6470773e-05, No Iterations 51
+time step continuity errors : sum local = 0.00029335329, global = -2.906725e-07, cumulative = -6.7778354e-07
+Setting residual field for first solver iteration for solver field: omega
+smoothSolver:  Solving for omega, Initial residual = 0.031701418, Final residual = 7.6557072e-06, No Iterations 1
+Setting residual field for first solver iteration for solver field: k
+smoothSolver:  Solving for k, Initial residual = 0.047605347, Final residual = 0.00010163254, No Iterations 3
+bounding k, min: 0 max: 29.145711 average: 0.81651261
+ExecutionTime = 34.78 s  ClockTime = 42 s
+
+forceCoeffs forceCoeffs write:
+    Coefficient	Total	Pressure	Viscous	Internal
+    Cd:	16.103368	19.171437	-3.0680681	0
+    Cd(f):	8.4472686	10.036841	-1.5895727	0
+    Cd(r):	7.6560999	9.1345952	-1.4784953	0
+    Cl:	4.5764396	5.2086295	-0.63218991	0
+    Cl(f):	1.3815195	1.4024013	-0.020881783	0
+    Cl(r):	3.1949201	3.8062282	-0.61130812	0
+    CmPitch:	-0.90670032	-1.2019135	0.29521317	0
+    CmRoll:	0.39558436	0.45112307	-0.055538709	0
+    CmYaw:	-0.26083289	-0.41132497	0.15049208	0
+    Cs:	-0.85073727	-1.0090604	0.15832308	0
+    Cs(f):	-0.68620153	-0.91585515	0.22965362	0
+    Cs(r):	-0.16453574	-0.093205202	-0.071330542	0
+
+Time = 4
+
+Setting residual field for first solver iteration for solver field: Ux
+smoothSolver:  Solving for Ux, Initial residual = 0.00076598859, Final residual = 4.8439178e-06, No Iterations 3
+Setting residual field for first solver iteration for solver field: Uy
+smoothSolver:  Solving for Uy, Initial residual = 0.005501767, Final residual = 2.7384312e-05, No Iterations 4
+Setting residual field for first solver iteration for solver field: Uz
+smoothSolver:  Solving for Uz, Initial residual = 0.0016178548, Final residual = 6.2969695e-06, No Iterations 4
+Setting residual field for first solver iteration for solver field: p
+GAMG:  Solving for p, Initial residual = 0.21272129, Final residual = 0.002007123, No Iterations 21

@@ -74,7 +74,7 @@ def build_triangles(slant_angle_deg, radius):
     def corners(s):
         x, h, zb, zt = s
         # loop order: bottom-left, bottom-right, top-right, top-left
-        return [(x, -h, zb), (x, h, zb), (x, h, zt), (x, -h, zt)]
+        return [(x, 0, zb), (x, h, zb), (x, h, zt), (x, 0, zt)]
 
     rings = [corners(s) for s in secs]
     tris = []

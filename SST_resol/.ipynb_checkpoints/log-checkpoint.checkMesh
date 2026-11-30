@@ -1,0 +1,63 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : /cvmfs/soft.computecanada.ca/easybuild/software/2023/x86-64-v4/MPI/gcc12/openmpi4/openfoam/v2412/OpenFOAM-v2412/platforms/linux64GccDPInt32Opt/bin/checkMesh -parallel -constant
+Date   : Nov 27 2026
+Time   : 04:42:38
+Host   : cpupool3.int.mech501.calculquebec.cloud
+PID    : 24601
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol_copy
+nProcs : 16
+Hosts  :
+(
+    (cpupool3.int.mech501.calculquebec.cloud 8)
+    (cpupool4.int.mech501.calculquebec.cloud 8)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+[6] 
+[6] 
+[6] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[6] Expected a ')' while reading binaryBlock, found on line 21: error at stream position -1
+[6] 
+[6] 
+[6] file: processor6/constant/polyMesh/points at line 21.
+[6] 
+[6]     From bool Foam::Istream::readEnd(const char*)
+[6]     in file db/IOstreams/IOstreams/Istream.C at line 166.
+[6] 
+FOAM parallel run exiting
+[6] 
+--------------------------------------------------------------------------
+MPI_ABORT was invoked on rank 6 in communicator MPI_COMM_WORLD
+with errorcode 1.
+
+NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes.
+You may or may not see output from other processes, depending on
+exactly when Open MPI kills them.
+--------------------------------------------------------------------------
+[2026-11-27T04:42:41.411] error: *** STEP 1618.0 ON cpupool3 CANCELLED AT 2026-11-27T04:42:41 DUE TO TASK FAILURE ***
+srun: error: cpupool3: tasks 0-5,7: Terminated
+srun: error: cpupool3: task 6: Exited with exit code 1
+srun: error: cpupool4: tasks 8-15: Terminated
+srun: Force Terminated StepId=1618.0

@@ -1,0 +1,212 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : snappyHexMesh -overwrite -parallel
+Date   : Nov 26 2026
+Time   : 21:00:06
+Host   : cpupool3.int.mech501.calculquebec.cloud
+PID    : 19300
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol
+nProcs : 8
+Hosts  :
+(
+    (cpupool3.int.mech501.calculquebec.cloud 8)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Read mesh in = 0.05 s
+
+Overall mesh bounding box  : (-5 -5 0) (12 5 5)
+Relative tolerance         : 1e-06
+Absolute matching distance : 2.034699e-05
+
+Reading refinement surfaces.
+Read refinement surfaces in = 0 s
+
+Reading refinement shells.
+Refinement level according to distance to ahmed_body.stl
+    level 7 for all cells within 0.006 metre.
+    level 6 for all cells within 0.03 metre.
+    level 5 for all cells within 0.08 metre.
+Refinement level 3 for all cells inside refinementBox_body
+Refinement level 4 for all cells inside refinementBox_wake
+Refinement level 4 for all cells inside refinementBox_near
+Read refinement shells in = 0 s
+
+Setting refinement level of surface to be consistent with shells.
+For geometry ahmed_body.stl detected 0 uncached triangles out of 116
+Checked shell refinement in = 0 s
+
+Reading features.
+Read edgeMesh ahmed_body.eMesh
+    points      : 56
+    edges       : 57
+    boundingBox : (0.00085551391 -0.1945 0.050000001) (1.044 0.1945 0.338)
+
+Refinement level according to distance to "ahmed_body.eMesh" (56 points, 57 edges).
+    level 8 for all cells within 0 metre.
+Read features in = 0 s
+
+
+Determining initial surface intersections
+-----------------------------------------
+
+Edge intersection testing:
+    Number of edges             : 326375
+    Number of edges to retest   : 0
+    Number of intersected edges : 0
+Edge intersection testing:
+    Number of edges             : 326375
+    Number of edges to retest   : 326375
+    Number of intersected edges : 48
+Calculated surface intersections in = 0.1 s
+
+Initial mesh : cells:106250  faces:326375  points:114036  unbalance:0.00992
+Cells per refinement level:
+    0	106250
+Setting refinement level of surface to be consistent with curvature.
+Checked curvature refinement in = 0 s
+
+
+Adding patches for surface regions
+----------------------------------
+
+Patch Type                Region                        
+----- ----                ------                        
+ahmed_body:
+
+6     wall                ahmed_body                    
+
+Added patches in = 0 s
+
+Edge intersection testing:
+    Number of edges             : 326375
+    Number of edges to retest   : 0
+    Number of intersected edges : 48
+Decomposition method scotch [8]
+[4] 
+[4] 
+[4] --> FOAM FATAL IO ERROR: (openfoam-[5] 
+[5] 
+[5] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[5] Expected true/false, on/off... found flase
+[5] 
+[5] 
+[5] file: stream/snap at line 0.[6] 
+[6] 
+[6] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[6] Expected true/false, on/off... found flase
+[6] 
+[6] 
+[6] file: stream/snap at line 0.
+[6] 
+[7] 
+[7] 
+[7] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[7] Expected true/false, on/off... found flase
+[7] 
+[7] 
+[7] file: stream/snap at line 0.
+[7] 
+[7]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[2] 
+[2] 
+[2] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[2] Expected true/false, on/off... found flase
+[2] 
+[2] 
+[2] file: stream/snap at line 0.
+[2] 
+[2]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[2]     in file primitives/bools/Switch/Switch.C at line 369.
+[2] 
+FOAM parallel run exiting
+[2] 
+[6]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[6]     in file primitives/bools/Switch/Switch.C at line 369.
+[6] 
+FOAM parallel run exiting
+[6] 
+[0] 
+[0] 
+[0] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[0] Expected true/false, on/off... found flase
+[0] 
+[0] 
+[0] file: system/snappyHexMeshDict/snap at line 18.
+[0] 
+[0]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[0]     in file primitives/bools/Switch/Switch.C at line 369.
+[0] 
+FOAM parallel run exiting
+[0] 
+[7]     in file primitives/bools/Switch/Switch.C at line 369.
+[7] 
+FOAM parallel run exiting
+[7] 
+[3] 
+[3] 
+[3] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[3] Expected true/false, on/off... found flase
+[3] 
+[3] 
+[3] file: stream/snap at line 0.
+[3] 
+[3]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[3]     in file primitives/bools/Switch/Switch.C at line 369.
+[3] 
+FOAM parallel run exiting
+[3] 
+2412)
+[4] Expected true/false, on/off... found flase
+[4] 
+[4] 
+[4] file: stream/snap at line 0.
+[4] 
+[4]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[4]     in file primitives/bools/Switch/Switch.C at line 369.
+[4] 
+FOAM parallel run exiting
+[4] 
+
+[5] 
+[5]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[5]     in file primitives/bools/Switch/Switch.C at line 369.
+[5] 
+FOAM parallel run exiting
+[5] 
+[1] 
+[1] 
+[1] --> FOAM FATAL IO ERROR: (openfoam-2412)
+[1] Expected true/false, on/off... found flase
+[1] 
+[1] 
+[1] file: stream/snap at line 0.
+[1] 
+[1]     From Foam::Istream& Foam::operator>>(Istream&, Switch&)
+[1]     in file primitives/bools/Switch/Switch.C at line 369.
+[1] 
+FOAM parallel run exiting
+[1] 

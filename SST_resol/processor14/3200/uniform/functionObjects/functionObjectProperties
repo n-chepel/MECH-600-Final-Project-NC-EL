@@ -1,0 +1,105 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "3200/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    forceCoeffs
+    {
+        scalar
+        {
+            Cd              0.2525792773950967;
+            CdPressure      0.2095654131662029;
+            CdViscous       0.04301386422889371;
+            CdInternal      0;
+            Cd(f)           0.1536556150002495;
+            Cd(f)Pressure   0.1320001933391009;
+            Cd(f)Viscous    0.02165542166114857;
+            Cd(f)Internal   0;
+            Cd(r)           0.09892366239484715;
+            Cd(r)Pressure   0.07756521982710202;
+            Cd(r)Viscous    0.02135844256774514;
+            Cd(r)Internal   0;
+            Cl              0.243984052507596;
+            ClPressure      0.2435545297937822;
+            ClViscous       0.0004295227138138573;
+            ClInternal      0;
+            Cl(f)           0.007839795218029744;
+            Cl(f)Pressure   0.007600558459019344;
+            Cl(f)Viscous    0.0002392367590104004;
+            Cl(f)Internal   0;
+            Cl(r)           0.2361442572895663;
+            Cl(r)Pressure   0.2359539713347628;
+            Cl(r)Viscous    0.0001902859548034569;
+            Cl(r)Internal   0;
+            CmPitch         -0.1141522310357683;
+            CmPitchPressure -0.1141767064378717;
+            CmPitchViscous  2.447540210347177e-05;
+            CmPitchInternal 0;
+            CmRoll          0.02736597630270117;
+            CmRollPressure  0.02721748675599945;
+            CmRollViscous   0.0001484895467017158;
+            CmRollInternal  0;
+            CmYaw           -0.2174586786002248;
+            CmYawPressure   -0.2109372862483253;
+            CmYawViscous    -0.006521392351899459;
+            CmYawInternal   0;
+            Cs              1.20848573918108;
+            CsPressure      1.206561336446741;
+            CsViscous       0.001924402734339217;
+            CsInternal      0;
+            Cs(f)           0.3867841909903154;
+            Cs(f)Pressure   0.3923433819750453;
+            Cs(f)Viscous    -0.005559190984729851;
+            Cs(f)Internal   0;
+            Cs(r)           0.8217015481907649;
+            Cs(r)Pressure   0.8142179544716959;
+            Cs(r)Viscous    0.007483593719069067;
+            Cs(r)Internal   0;
+        }
+    }
+    fieldResiduals
+    {
+        scalar
+        {
+            Ux_initial      3.7455158e-05;
+            Ux_final        2.4270001e-07;
+            Uy_initial      0.00060139603;
+            Uy_final        4.0959325e-06;
+            Uz_initial      0.0043179837;
+            Uz_final        3.0389543e-05;
+            k_initial       0.00017918391;
+            k_final         1.1045912e-06;
+            omega_initial   1.3251691e-08;
+            omega_final     3.5223932e-09;
+            p_initial       0.0012846127;
+            p_final         6.254385e-06;
+        }
+        label
+        {
+            Ux_iters        4;
+            Uy_iters        4;
+            Uz_iters        4;
+            k_iters         4;
+            omega_iters     1;
+            p_iters         4;
+        }
+    }
+}
+
+
+// ************************************************************************* //

@@ -1,0 +1,459 @@
+Ahmed body STL written to constant/triSurface/ahmed_body.stl
+  Slant angle: 25.0°
+  Nose radius: 0.1 m
+  Triangles:   116
+  Volume:      0.055372 m3
+Lmod Warning:
+-------------------------------------------------------------------------------
+The following dependent module(s) are not currently loaded: ipykernel/2026a
+(required by: ipython-kernel/3.11)
+-------------------------------------------------------------------------------
+
+
+
+
+The following have been reloaded with a version change:
+  1) hdf5-mpi/1.14.6 => hdf5-mpi/1.14.2
+  2) ipykernel/2025a => ipykernel/2023b
+  3) paraview/6.0.0 => paraview/5.11.2
+  4) qt/6.5.3 => qt/5.15.11
+  5) scipy-stack/2025a => scipy-stack/2023b
+
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh
+Date   : Nov 27 2026
+Time   : 15:30:51
+Host   : cpupool6.int.mech501.calculquebec.cloud
+PID    : 4303
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+
+Creating topology patches - from boundary section
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list (topological search)...
+Deleting polyMesh directory "constant/polyMesh"
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale (1 1 1)
+    Block 0 cell size :
+        i : 0.2 .. 0.2
+        j : 0.1 .. 0.1
+        k : 0.2 .. 0.2
+
+No patch pairs to merge
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (-5 0 0) (12 5 5)
+  nPoints: 114036
+  nCells: 106250
+  nFaces: 326375
+  nInternalFaces: 311125
+----------------
+Patches
+----------------
+  patch 0 (start: 311125 size: 1250) name: inlet
+  patch 1 (start: 312375 size: 1250) name: outlet
+  patch 2 (start: 313625 size: 4250) name: ground
+  patch 3 (start: 317875 size: 4250) name: top
+  patch 4 (start: 322125 size: 2125) name: side_left
+  patch 5 (start: 324250 size: 2125) name: side_right
+
+End
+
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : surfaceFeatureExtract
+Date   : Nov 27 2026
+Time   : 15:30:51
+Host   : cpupool6.int.mech501.calculquebec.cloud
+PID    : 4305
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+
+Note: Feature line extraction only valid on closed manifold surfaces
+
+Reading surfaceFeatureExtractDict
+
+Surfaces     : ahmed_body.stl
+Output       : ahmed_body
+Load options : offset
+Write options: writeObj=yes writeVTK=off
+
+Statistics:
+Triangles    : 116 in 1 region(s)
+Vertices     : 60
+Bounding Box : (0 0 0.050000001) (1.044 0.1945 0.338)
+
+Constructing feature set from included angle 170
+Selecting edges based purely on geometric tests: no
+
+Initial Feature set:
+    points : 8
+    edges  : 60
+    of which
+        region edges   : 0
+        external edges : 60
+        internal edges : 0
+
+Final Feature set:
+    points : 58
+    of which
+        convex             : 8
+        concave            : 0
+        mixed              : 0
+        non-feature        : 50
+    edges  : 60
+    of which
+        external edges     : 60
+        internal edges     : 0
+        flat edges         : 0
+        open edges         : 0
+        multiply connected : 0
+
+Writing extendedFeatureEdgeMesh to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body.extendedFeatureEdgeMesh"
+
+Writing extendedEdgeMesh components to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body"
+Writing 8 convex feature points to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_convexFeaturePts.obj"
+Writing 0 concave feature points to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_concaveFeaturePts.obj"
+Writing 0 mixed feature points to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_mixedFeaturePts.obj"
+Writing 0 mixed feature point structure to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_mixedFeaturePtsStructure.obj"
+Writing 60 external edges to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_externalEdges.obj"
+Writing 0 internal edges to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_internalEdges.obj"
+Writing 0 flat edges to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_flatEdges.obj"
+Writing 0 open edges to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_openEdges.obj"
+Writing 0 multiple edges to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_multipleEdges.obj"
+Writing 0 region edges to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_regionEdges.obj"
+Writing 60 edge directions to "/scratch/edmlu/finalproj/SST_resol/constant/extendedFeatureEdgeMesh/ahmed_body_edgeDirections.obj"
+
+Writing featureEdgeMesh to "/scratch/edmlu/finalproj/SST_resol/constant/triSurface/ahmed_body.eMesh"
+ExecutionTime = 0 s  ClockTime = 0 s
+
+End
+
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : decomposePar -force
+Date   : Nov 27 2026
+Time   : 15:30:52
+Host   : cpupool6.int.mech501.calculquebec.cloud
+PID    : 4307
+I/O    : uncollated
+Case   : /scratch/edmlu/finalproj/SST_resol
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+
+
+Decomposing mesh
+
+Create mesh
+
+Calculating distribution of cells
+Decomposition method scotch [16] (region region0)
+
+Finished decomposition in 0.54 s
+
+Calculating original mesh data
+
+Distributing cells to processors
+
+Distributing faces to processors
+
+Distributing points to processors
+
+Constructing processor meshes
+
+Processor 0
+    Number of cells = 6706
+    Number of points = 7918
+    Number of faces shared with processor 1 = 500
+    Number of faces shared with processor 2 = 302
+    Number of faces shared with processor 3 = 24
+    Number of faces shared with processor 5 = 24
+    Number of faces shared with processor 7 = 282
+    Number of faces shared with processor 10 = 50
+    Number of faces shared with processor 11 = 295
+    Number of processor patches = 7
+    Number of processor faces = 1477
+    Number of boundary faces = 825
+
+Processor 1
+    Number of cells = 6705
+    Number of points = 7888
+    Number of faces shared with processor 0 = 500
+    Number of faces shared with processor 3 = 325
+    Number of faces shared with processor 4 = 23
+    Number of faces shared with processor 6 = 269
+    Number of faces shared with processor 7 = 19
+    Number of faces shared with processor 10 = 343
+    Number of processor patches = 6
+    Number of processor faces = 1479
+    Number of boundary faces = 765
+
+Processor 2
+    Number of cells = 6574
+    Number of points = 7776
+    Number of faces shared with processor 0 = 302
+    Number of faces shared with processor 3 = 542
+    Number of faces shared with processor 4 = 32
+    Number of faces shared with processor 5 = 264
+    Number of processor patches = 4
+    Number of processor faces = 1140
+    Number of boundary faces = 1138
+
+Processor 3
+    Number of cells = 6636
+    Number of points = 7819
+    Number of faces shared with processor 0 = 24
+    Number of faces shared with processor 1 = 325
+    Number of faces shared with processor 2 = 542
+    Number of faces shared with processor 4 = 273
+    Number of processor patches = 4
+    Number of processor faces = 1164
+    Number of boundary faces = 1082
+
+Processor 4
+    Number of cells = 6706
+    Number of points = 7910
+    Number of faces shared with processor 1 = 23
+    Number of faces shared with processor 2 = 32
+    Number of faces shared with processor 3 = 273
+    Number of faces shared with processor 5 = 556
+    Number of faces shared with processor 6 = 311
+    Number of processor patches = 5
+    Number of processor faces = 1195
+    Number of boundary faces = 1091
+
+Processor 5
+    Number of cells = 6612
+    Number of points = 7818
+    Number of faces shared with processor 0 = 24
+    Number of faces shared with processor 2 = 264
+    Number of faces shared with processor 4 = 556
+    Number of faces shared with processor 6 = 24
+    Number of faces shared with processor 7 = 300
+    Number of processor patches = 5
+    Number of processor faces = 1168
+    Number of boundary faces = 1120
+
+Processor 6
+    Number of cells = 6663
+    Number of points = 7851
+    Number of faces shared with processor 1 = 269
+    Number of faces shared with processor 4 = 311
+    Number of faces shared with processor 5 = 24
+    Number of faces shared with processor 7 = 504
+    Number of faces shared with processor 10 = 28
+    Number of faces shared with processor 15 = 312
+    Number of processor patches = 6
+    Number of processor faces = 1448
+    Number of boundary faces = 806
+
+Processor 7
+    Number of cells = 6625
+    Number of points = 7825
+    Number of faces shared with processor 0 = 282
+    Number of faces shared with processor 1 = 19
+    Number of faces shared with processor 5 = 300
+    Number of faces shared with processor 6 = 504
+    Number of faces shared with processor 10 = 3
+    Number of faces shared with processor 11 = 57
+    Number of faces shared with processor 14 = 288
+    Number of faces shared with processor 15 = 12
+    Number of processor patches = 8
+    Number of processor faces = 1465
+    Number of boundary faces = 811
+
+Processor 8
+    Number of cells = 6700
+    Number of points = 7902
+    Number of faces shared with processor 9 = 525
+    Number of faces shared with processor 10 = 301
+    Number of faces shared with processor 11 = 43
+    Number of faces shared with processor 12 = 296
+    Number of processor patches = 4
+    Number of processor faces = 1165
+    Number of boundary faces = 1117
+
+Processor 9
+    Number of cells = 6592
+    Number of points = 7792
+    Number of faces shared with processor 8 = 525
+    Number of faces shared with processor 11 = 316
+    Number of faces shared with processor 12 = 278
+    Number of faces shared with processor 14 = 47
+    Number of processor patches = 4
+    Number of processor faces = 1166
+    Number of boundary faces = 1110
+
+Processor 10
+    Number of cells = 6706
+    Number of points = 7943
+    Number of faces shared with processor 0 = 50
+    Number of faces shared with processor 1 = 343
+    Number of faces shared with processor 6 = 28
+    Number of faces shared with processor 7 = 3
+    Number of faces shared with processor 8 = 301
+    Number of faces shared with processor 11 = 535
+    Number of faces shared with processor 12 = 42
+    Number of faces shared with processor 15 = 235
+    Number of processor patches = 8
+    Number of processor faces = 1537
+    Number of boundary faces = 813
+
+Processor 11
+    Number of cells = 6665
+    Number of points = 7882
+    Number of faces shared with processor 0 = 295
+    Number of faces shared with processor 7 = 57
+    Number of faces shared with processor 8 = 43
+    Number of faces shared with processor 9 = 316
+    Number of faces shared with processor 10 = 535
+    Number of faces shared with processor 12 = 13
+    Number of faces shared with processor 14 = 252
+    Number of faces shared with processor 15 = 30
+    Number of processor patches = 8
+    Number of processor faces = 1541
+    Number of boundary faces = 767
+
+Processor 12
+    Number of cells = 6576
+    Number of points = 7845
+    Number of faces shared with processor 8 = 296
+    Number of faces shared with processor 9 = 278
+    Number of faces shared with processor 10 = 42
+    Number of faces shared with processor 11 = 13
+    Number of faces shared with processor 13 = 582
+    Number of faces shared with processor 14 = 172
+    Number of faces shared with processor 15 = 210
+    Number of processor patches = 7
+    Number of processor faces = 1593
+    Number of boundary faces = 811
+
+Processor 13
+    Number of cells = 6579
+    Number of points = 7802
+    Number of faces shared with processor 12 = 582
+    Number of faces shared with processor 14 = 223
+    Number of faces shared with processor 15 = 148
+    Number of processor patches = 3
+    Number of processor faces = 953
+    Number of boundary faces = 1367
+
+Processor 14
+    Number of cells = 6603
+    Number of points = 7819
+    Number of faces shared with processor 7 = 288
+    Number of faces shared with processor 9 = 47
+    Number of faces shared with processor 11 = 252
+    Number of faces shared with processor 12 = 172
+    Number of faces shared with processor 13 = 223
+    Number of faces shared with processor 15 = 489
+    Number of processor patches = 6
+    Number of processor faces = 1471
+    Number of boundary faces = 835
+
+Processor 15
+    Number of cells = 6602
+    Number of points = 7777
+    Number of faces shared with processor 6 = 312
+    Number of faces shared with processor 7 = 12
+    Number of faces shared with processor 10 = 235
+    Number of faces shared with processor 11 = 30
+    Number of faces shared with processor 12 = 210
+    Number of faces shared with processor 13 = 148
+    Number of faces shared with processor 14 = 489
+    Number of processor patches = 7
+    Number of processor faces = 1436
+    Number of boundary faces = 792
+
+Number of processor faces = 10699
+Max number of cells = 6706 (0.98447059% above average 6640.625)
+Max number of processor patches = 8 (39.130435% above average 5.75)
+Max number of faces between processors = 1593 (19.113936% above average 1337.375)
+
+Time = 0
+
+Processor 0: field transfer
+Processor 1: field transfer
+Processor 2: field transfer
+Processor 3: field transfer
+Processor 4: field transfer
+Processor 5: field transfer
+Processor 6: field transfer
+Processor 7: field transfer
+Processor 8: field transfer
+Processor 9: field transfer
+Processor 10: field transfer
+Processor 11: field transfer
+Processor 12: field transfer
+Processor 13: field transfer
+Processor 14: field transfer
+Processor 15: field transfer
+
+End
+
