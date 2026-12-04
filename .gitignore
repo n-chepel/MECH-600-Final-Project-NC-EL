@@ -1,0 +1,13 @@
+**/images/
+**/notes/
+**/tools/
+**/logs/
+**/postProcessing/
+**/processor*/
+**/constant/polyMesh/
+**/[1-9]*/
+**/[1-9][0-9]*/
+**/[1-9][0-9][0-9]*/
+**/[1-9][0-9][0-9][0-9]*/
+**/*.out
+**/.ipynb_checkpoints/
