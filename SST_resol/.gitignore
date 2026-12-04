@@ -1,0 +1,4 @@
+**/constant/polyMesh/points
+**/constant/polyMesh/neighbour
+**/constant/polyMesh/faces
+**/constant/polyMesh/owner

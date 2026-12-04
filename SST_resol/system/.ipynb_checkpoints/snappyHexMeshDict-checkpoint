@@ -29,75 +29,53 @@ geometry
     refinementBox_body
     {
         type searchableBox;
-        min ( -0.5  -0.4   0.0 );
+        min ( -0.5   0.0   0.0 );
         max (  2.0   0.4   0.6 );
     }
 
     refinementBox_wake
     {
         type searchableBox;
-        min (  1.0  -0.6   0.0 );
+        min (  1.0   0.0   0.0 );
         max (  4.0   0.6   0.6 );
     }
 
     refinementBox_near
     {
         type searchableBox;
-        min ( -0.2  -0.3   0.0 );
+        min ( -0.2   0.0   0.0 );
         max (  1.5   0.3   0.5 );
     }
 }
 
 castellatedMeshControls
 {
-    maxLocalCells       1000000;
-    maxGlobalCells      5000000;
+    maxLocalCells       5000000;
+    maxGlobalCells      60000000;     // 5M was too low for this
+
     minRefinementCells  10;
     maxLoadUnbalance    0.10;
     nCellsBetweenLevels 3;
 
-    features
-    (
-        {
-            file "ahmed_body.eMesh";
-            level 6;
-        }
-    );
-
+    features ( { file "ahmed_body.eMesh"; level 7; } );   // sharp edges one level finer
+    
     refinementSurfaces
     {
-        ahmed_body
-        {
-            level (5 6);
-
-            patchInfo
-            {
-                type wall;
-            }
-        }
+        ahmed_body { level (7 7); patchInfo { type wall; } }   // uniform level 7, no 6/7 mix
     }
 
     resolveFeatureAngle 30;
 
     refinementRegions
     {
-        refinementBox_near
+        ahmed_body                     // uniform shell of level-7 cells around the body
         {
-            mode inside;
-            levels ((1e15 4));
+            mode distance;
+            levels ((0.006 7) (0.03 6) (0.08 5));
         }
-
-        refinementBox_body
-        {
-            mode inside;
-            levels ((1e15 3));
-        }
-
-        refinementBox_wake
-        {
-            mode inside;
-            levels ((1e15 3));
-        }
+        refinementBox_near { mode inside; levels ((1e15 4)); }
+        refinementBox_body { mode inside; levels ((1e15 3)); }
+        refinementBox_wake { mode inside; levels ((1e15 3)); }
     }
 
     locationInMesh (3.0 0.0 2.5);
@@ -120,35 +98,32 @@ snapControls
 
 addLayersControls
 {
-    relativeSizes   true;
-
+    relativeSizes       false;
     layers
     {
-        "ahmed_body.*"
-        {
-            nSurfaceLayers 20;
-        }
-        ground
-        {
-            nSurfaceLayers 12;
-        }
+        ahmed_body { nSurfaceLayers 16; }
+        
     }
 
-    expansionRatio          1.2;
-    finalLayerThickness     0.5;
-    minThickness            0.01;
-    nGrow                   0;
-    featureAngle            130;
-    slipFeatureAngle        30;
-    nRelaxIter              5;
-    nSmoothSurfaceNormals   1;
-    nSmoothNormals          3;
-    nSmoothThickness        10;
-    maxFaceThicknessRatio   0.5;
-    maxThicknessToMedialRatio 0.3;
-    minMedialAxisAngle      90;
-    nBufferCellsNoExtrude   0;
-    nLayerIter              100;
+    firstLayerThickness 10e-6;
+    expansionRatio      1.15;
+    minThickness        5e-6;
+
+    nGrow                     0;
+    featureAngle              180;   // allow extrusion around all body edges
+    slipFeatureAngle          30;
+    nRelaxIter                5;
+    nSmoothSurfaceNormals     3;
+    nSmoothNormals            5;
+    nSmoothThickness          10;
+    maxFaceThicknessRatio     0.5;
+    maxThicknessToMedialRatio 0.5;
+    minMedialAxisAngle        90;
+    nMedialAxisIter           10;
+    nSmoothDisplacement       90;
+    nBufferCellsNoExtrude     0;
+    nLayerIter                50;
+    nRelaxedIter              20;
 }
 
 meshQualityControls
