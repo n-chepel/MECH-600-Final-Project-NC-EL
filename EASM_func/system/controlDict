@@ -49,6 +49,23 @@ functions
     #include "forceCoeffs"
     #include "fieldResiduals"
     #includeFunc yPlus
+
+    turbulenceFields1
+    {
+        type            turbulenceFields;
+        libs            (fieldFunctionObjects);
+        fields          (R k);
+        writeControl    writeTime;
+    }
+
+    Rcomponents
+    {
+        type            components;
+        libs            (fieldFunctionObjects);
+        field           turbulenceProperties:R;
+        writeControl    writeTime;
+    }
+
 }
 
 // ************************************************************************* //
