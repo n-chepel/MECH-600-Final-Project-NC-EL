@@ -24,7 +24,7 @@ forceCoeffs
     lRef            1.044;
 
     // Reference area (frontal area = width x height = 0.389 x 0.288)
-    Aref            0.112032;
+    Aref            0.056016;
 
     dragDir         (1 0 0);
     liftDir         (0 0 1);

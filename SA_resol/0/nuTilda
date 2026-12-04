@@ -39,17 +39,17 @@ boundaryField
 
     top
     {
-        type            symmetryPlane;
+        type            symmetry;
     }
 
     side_left
     {
-        type            symmetryPlane;
+        type            symmetry;
     }
 
     side_right
     {
-        type            symmetryPlane;
+        type            symmetry;
     }
 
     ahmed_body
