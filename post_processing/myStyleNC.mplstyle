@@ -1,0 +1,26 @@
+# Fonts / math (mathtext -> no external LaTeX needed)
+font.family      : serif
+mathtext.fontset : cm
+font.size        : 12
+
+# Lines
+lines.markersize : 3
+lines.linewidth  : 2.0
+
+# Figure
+figure.figsize   : 7.0, 4.2   # inches (5:3 aspect ratio)
+savefig.dpi      : 300
+
+# Ticks
+xtick.direction  : in
+ytick.direction  : in
+
+# Legend
+legend.frameon   : false
+legend.fontsize  : medium
+
+# Colour-blind-friendly colour cycle (tableau 10-blind)
+axes.prop_cycle  : cycler('color', ['332288', '88CCEE', '44AA99', '117733', '999933', 'DDCC77', 'CC6677', '882255', 'AA4499'])
+patch.facecolor  : 006BA4
+
+image.cmap       : viridis
