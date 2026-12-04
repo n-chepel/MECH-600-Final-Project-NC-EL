@@ -1,6 +1,6 @@
 # Post processing scripts
 
-See the merged_codes folder for the post-processing scripts, which generate:
+See the merged_codes folder in post_processing for the post-processing scripts, which generate:
 
 ### 1. Pressure coefficient distribution over the slant -- plot_cp_complete.py
 
